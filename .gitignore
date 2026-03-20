@@ -1,0 +1,25 @@
+# Prerequisites
+*.env
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Logs
+*.log
+
+# Streamlit/OS
+.streamlit/
+.DS_Store
+Thumbs.db
