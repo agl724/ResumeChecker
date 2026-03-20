@@ -45,6 +45,16 @@ An advanced Applicant Tracking System (ATS) dashboard and AI-powered Resume Scre
    ```
 
 ## 🧠 Architecture Overview
+
+### 1. Overall System Architecture
+![System Architecture](images/system_architecture.jpeg)
+
+### 2. RAG Fusion Mechanism
+![RAG Fusion](images/rag_fusion_architecture.jpeg)
+
+### 3. API Key Routing & Security
+![API Security](images/api_key_routing.jpeg)
+
 This project merges methodologies from several cutting-edge RAG repos:
 * **The Analyzer:** Performs single-pass prompting over the raw text extraction to return structural ATS insight.
 * **The RAG Engine:** The resume text is chunked into overlapping segments (1000 char size, 200 char overlap) and stored in FAISS. When a recruiter queries the chatbot, the question is factored by an LLM into multiple explicit sub-queries. The engine retrieves the top chunks for all sub-queries, fuses the ranks mathematically, and delivers the precisely grounded context to Llama-3 to generate the answer.
