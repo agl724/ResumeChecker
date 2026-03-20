@@ -7,3 +7,4 @@ faiss-cpu
 PyPDF2
 pypdf
 python-dotenv
+langchain-groq
