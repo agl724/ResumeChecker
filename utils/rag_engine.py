@@ -44,7 +44,7 @@ class ChatBot_Agent:
     """
 
     def __init__(self):
-        self.llm = ChatGroq(model="llama-3.3-70b-versatile", temperature=0.1, groq_api_key=os.getenv("GROQ_API_KEY"))
+        self.llm = ChatGroq(model="openai/gpt-oss-120b", temperature=0.1, groq_api_key=os.getenv("GROQ_API_KEY"))
 
     def invoke_with_retry(self, messages: list, max_retries: int = 3) -> str:
         """
